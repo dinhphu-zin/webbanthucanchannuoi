@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/kaka/bai4/web/INC/_cart.jsp</file>
+            <file>file:/C:/kaka/bai4/web/INC/admin/_order-detailadmin.jsp</file>
+            <file>file:/C:/kaka/bai4/web/INC/admin/_qlproduct.jsp</file>
+            <file>file:/C:/kaka/bai4/src/java/controller/AdminProductServlet.java</file>
+            <file>file:/C:/kaka/bai4/src/java/data/impl/ProductImpl.java</file>
+            <file>file:/C:/kaka/bai4/web/INC/admin/_qlcategory.jsp</file>
+            <file>file:/C:/kaka/bai4/web/INC/_chitietsanpham.jsp</file>
+            <file>file:/C:/kaka/bai4/web/INC/flashsale.jsp</file>
+            <file>file:/C:/kaka/bai4/web/INC/_order_detail.jsp</file>
+            <file>file:/C:/kaka/bai4/web/INC/_order.jsp</file>
+            <file>file:/C:/kaka/bai4/web/INC/_checkout.jsp</file>
+            <file>file:/C:/kaka/bai4/web/INC/fooother.jsp</file>
+            <file>file:/C:/kaka/bai4/src/java/controller/CheckoutServlet.java</file>
+            <file>file:/C:/kaka/bai4/src/java/controller/AddressServlet.java</file>
+            <file>file:/C:/kaka/bai4/src/java/controller/AddToCartServlet.java</file>
+            <file>file:/C:/kaka/bai4/src/java/controller/OrderServlet.java</file>
+            <file>file:/C:/kaka/bai4/src/java/controller/PlaceOrderServlet.java</file>
+        </group>
+    </open-files>
+</project-private>
